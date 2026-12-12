@@ -830,7 +830,7 @@
       components:
       - AutoCompleteCondition
 
-# birthday!
+# birthday!!
 - type: entity
   parent: BaseTouristObjective
   id: TouristBirthdayGimmickObjective
